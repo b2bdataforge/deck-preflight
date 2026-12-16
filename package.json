@@ -1,0 +1,19 @@
+{
+  "name": "deck-preflight-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm --workspace=packages/cli run build",
+    "test": "vitest run",
+    "verify:artifacts": "node scripts/verify-artifacts.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

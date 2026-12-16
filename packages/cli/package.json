@@ -1,0 +1,44 @@
+{
+  "name": "deck-preflight",
+  "version": "1.0.0",
+  "description": "Zero-server Godot 4 Steam Deck & SteamOS release readiness scanner and Pro auto-fix kit",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "deck-preflight": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "godot",
+    "godot4",
+    "steam-deck",
+    "steamos",
+    "steam-frame",
+    "arm64",
+    "gamedev",
+    "cli",
+    "linter",
+    "preflight"
+  ],
+  "author": "b2bdataforge <b2bdataforge@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/b2bdataforge/deck-preflight.git"
+  },
+  "homepage": "https://github.com/b2bdataforge/deck-preflight#readme",
+  "bugs": {
+    "url": "https://github.com/b2bdataforge/deck-preflight/issues"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/cli.js', 0o755)\""
+  }
+}
